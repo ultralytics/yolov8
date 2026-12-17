@@ -28,6 +28,10 @@ fast, accurate, and easy-to-use Python and CLI workflow.
 This repository is a lightweight discovery page for YOLOv8. The canonical implementation, package releases, model
 downloads, issues, and pull requests are maintained in [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics).
 
+<a href="https://platform.ultralytics.com/ultralytics/yolov8" target="_blank">
+  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/58d157eb23a8b0e12a5935a401e595f64be84f84/docs/yolov8-comparison-plots.avif" alt="YOLOv8 COCO mAP versus parameter count and GPU latency">
+</a>
+
 <div align="center">
   <a href="https://github.com/ultralytics"><img src="https://github.com/ultralytics/assets/raw/main/social/logo-social-github.png" width="2%" alt="Ultralytics GitHub"></a>
   <img src="https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png" width="2%" alt="space">

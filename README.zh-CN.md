@@ -26,6 +26,10 @@
 本仓库是 YOLOv8 的轻量级发现入口。官方实现、软件包发布、模型下载、Issues 和 Pull Requests 均在
 [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) 仓库维护。
 
+<a href="https://platform.ultralytics.com/ultralytics/yolov8" target="_blank">
+  <img width="100%" src="https://raw.githubusercontent.com/ultralytics/assets/58d157eb23a8b0e12a5935a401e595f64be84f84/docs/yolov8-comparison-plots.avif" alt="YOLOv8 在 COCO 上的 mAP 与参数量和 GPU 延迟的关系">
+</a>
+
 ## 📄 文档
 
 请参阅下文了解快速安装和 YOLOv8 使用示例。有关训练、验证、预测和部署的完整指南，请参阅
